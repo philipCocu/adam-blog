@@ -4,7 +4,7 @@ layout: post
 title: Mis primeros pasos con Git y GitHub
 date: 2026-12-16 10:28:00 +0100
 description: Aprendiendo a utilizar Git, GitHub y GitHub Pages.
-img: post-1.jpg
+img: git-portada.jpg
 tags: [Git, GitHub, Desarrollo]
 ---
 
