@@ -1,4 +1,3 @@
-
 ---
 layout: post
 title: Mis primeros pasos con Git y GitHub
